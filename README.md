@@ -1,3 +1,3 @@
 # instagram-agent-skill-adapted
 
-Adaptacao para a comunidade Muse. Veja SKILL.md. Creditos e licencas em CREDITOS-E-LICENCAS.md.
+Adaptation for the Muse community. See SKILL.md. Credits and licenses in CREDITS-AND-LICENSES.md.

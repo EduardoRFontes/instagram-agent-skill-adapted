@@ -1,23 +1,23 @@
 ---
-name: instagram-aplicacao-muse
-description: Aplicar skills de Instagram (audit, profile, carousel, reel, caption, story, dm, reply, viral, repurpose, plan) a uma marca — perfil e conteúdo preparados, publicação só com aprovação. Use ao montar ou auditar presença de marca no Instagram.
+name: instagram-application-muse
+description: Apply Instagram skills (audit, profile, carousel, reel, caption, story, dm, reply, viral, repurpose, plan) to a brand — profile and content prepared, publishing only with approval. Use when building or auditing a brand's Instagram presence.
 ---
-# Instagram — aplicação (adaptação Muse)
+# Instagram — application (Muse adaptation)
 
-Adaptações compartilhadas para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
-Origem: github.com/Jakeschincariol/instagram-agent-skill (MIT, Jake Schincariol), 13 skills.
+Adaptations shared with the Muse community. Adapted method, with no personal, channel or business data.
+Source: github.com/Jakeschincariol/instagram-agent-skill (MIT, Jake Schincariol), 13 skills.
 
-## Método
-1. **Auditoria com nota:** perfil pontuado por rubrica (foto, nome buscável, bio com
-   promessa+prova+CTA, link, destaques) antes/depois projetado.
-2. **Perfil primeiro:** nome = marca + termo que o público busca; bio = promessa,
-   prova com número real, CTA. Link só quando o destino estiver pronto.
-3. **Conteúdo preparado, não postado:** carrosséis (assunto, questão/exemplo real,
-   oferta honesta), reel faceless, stories, respostas e DMs em documento —
-   publicação é aprovação separada do dono, item a item.
-4. **Conta nova = devagar:** edições em massa e automação em conta recém-criada
-   disparam suspensão; espaçar mudanças, nada de bot, sem conta reserva.
-5. **Voz documentada:** voice.md com tom, proibições (promessa inventada, prova
-   falsa) e exemplos aprovados; todo texto passa por ela.
-6. **Calendário semanal** encaixado nos outros canais; reaproveitar mestres fora
-   do Instagram (Shorts/TikTok) em vez de depender de uma plataforma só.
+## Method
+1. **Scored audit:** profile scored against a rubric (photo, searchable name, bio with
+   promise + proof + CTA, link, highlights), before vs. projected after.
+2. **Profile first:** name = brand + the term the audience searches for; bio = promise,
+   proof with a real number, CTA. Link only when the destination is ready.
+3. **Content prepared, not posted:** carousels (topic, real question/example,
+   honest offer), faceless reel, stories, replies and DMs in a document —
+   publishing is a separate owner approval, item by item.
+4. **New account = go slow:** bulk edits and automation on a freshly created account
+   trigger suspension; space out changes, no bots, no backup account.
+5. **Documented voice:** voice.md with tone, prohibitions (invented promises, fake
+   proof) and approved examples; every text goes through it.
+6. **Weekly calendar** fitted around the other channels; repurpose masters from outside
+   Instagram (Shorts/TikTok) instead of depending on a single platform.
